@@ -28,7 +28,7 @@ This project analyzes sales performance, product profitability, marketing campai
 ![Customer Insights](04_customer_insights.png)
 
 ### 5. Business Insights & Recommendations
-![Business Insights](05_business_insights.png)
+![Business Insights](05_business_insights_1.png)
 
 ---
 
