@@ -21,13 +21,10 @@ This project analyzes sales performance, product profitability, marketing campai
 ### 2. Product & Category Performance
 ![Product Performance](02_product_performance.png)
 
-### 3. Regional Sales Analysis
-![Regional Performance](03_regional_performance.png)
-
-### 4. Customer Insights
+### 3. Customer Insights
 ![Customer Insights](04_customer_insights.png)
 
-### 5. Business Insights & Recommendations
+### 4. Business Insights & Recommendations
 ![Business Insights](05_business_insights_1.png)
 ![Business Insights](05_business_insights_2.png)
 
